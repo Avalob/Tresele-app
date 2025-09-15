@@ -3,7 +3,7 @@ session_start();
 include '../config/database.php'; // Ajusta la ruta si es necesario
 
 $mensaje = '';
-$clave_correcta = 'FaniSaraAndrea3'; // Cambia esto por tu clave secreta
+$clave_correcta = ' '; // Cambia esto por tu clave secreta
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $clave_secreta = $_POST['clave_secreta'] ?? '';
