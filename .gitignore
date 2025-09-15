@@ -1,0 +1,3 @@
+config/database.php
+config/auth.php
+*.sql
