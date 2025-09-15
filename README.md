@@ -1,3 +1,115 @@
+# Tresele ERP
+
+![Pantallazo Dashboard](inicio.png)
+![Pantallazo Dashboard](index.png)
+
+
+Aplicación web ERP en producción para la gestión integral de la empresa familiar Tresele (Alcalá de Henares). Centraliza y digitaliza la gestión de clientes, citas, prendas, cobros, alumnos, matrículas, clases, empleados y colaboraciones externas. Actualmente está en uso real por el equipo de Tresele.
+
+---
+
+## 📑 Tabla de Contenidos
+1. [📝 Descripción General](#descripción-general)
+2. [✨ Características Principales](#características-principales)
+3. [📁 Estructura del Proyecto](#estructura-del-proyecto)
+4. [⚙️ Instalación y Configuración](#instalación-y-configuración)
+5. [🛠️ Tecnologías Utilizadas](#tecnologías-utilizadas)
+6. [📦 Módulos y Detalles](#módulos-y-detalles)
+7. [🔒 Seguridad](#seguridad)
+8. [🚀 Despliegue](#despliegue)
+9. [🌱 Mejoras Futuras](#mejoras-futuras)
+10. [📄 Licencia](#licencia)
+
+---
+
+## 📝 Descripción General
+Tresele ERP es una solución web personalizada para digitalizar y optimizar todos los procesos internos de la empresa, eliminando la gestión manual en papel y facilitando el acceso a la información histórica. Permite la gestión eficiente de la escuela de patronaje, el atelier de alta costura y la colaboración con diseñadores externos.
+
+## ✨ Características Principales
+- 👥 Gestión de clientes, productos, citas y pagos (atelier)
+- 🎓 Gestión de alumnos, matrículas, clases, asistencias y recuperaciones (escuela)
+- 🧑‍💼 Control de empleados y roles de usuario
+- 🎨 Módulo de colaboraciones externas (diseñador Llop)
+- 📊 Panel de inicio con estadísticas y gráficas en tiempo real
+- 📅 Calendarios interactivos para citas y pedidos
+- 🔔 Notificaciones visuales y validación de acciones
+- 🔐 Acceso seguro y controlado por roles
+
+## 📁 Estructura del Proyecto
+- `assets/` — Recursos estáticos (CSS, JS, imágenes)
+- `config/` — Configuración de base de datos y autenticación
+- `controllers/` — Lógica de negocio y controladores de cada módulo
+- `models/` — Modelos de datos y acceso a la base de datos
+- `views/` — Vistas y formularios para cada módulo
+- `index.php`, `login.php`, `logout.php` — Entradas principales de la aplicación
+
+## ⚙️ Instalación y Configuración
+1. Clona el repositorio y coloca los archivos en tu servidor web.
+2. Copia `config/database.example.php` a `config/database.php` y añade tus datos de conexión.
+3. Haz lo mismo con `config/auth.php` si es necesario.
+4. Importa el archivo SQL de ejemplo para crear la estructura de la base de datos.
+5. Accede a la aplicación desde tu navegador.
+
+## 🛠️ Tecnologías Utilizadas
+- **Backend:** PHP 7.2
+- **Base de datos:** MySQL/MariaDB
+- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap 5
+- **Librerías:** FullCalendar, SweetAlert2, ApexCharts, OverlayScrollbars
+- **Herramientas:** phpMyAdmin, Hostinger
+
+## 📦 Módulos y Detalles
+### 🎓 Escuela
+- Gestión de alumnos, matrículas, clases, asistencias y recuperaciones.
+- Control de pagos y bonos de clases.
+- Historial detallado de cada alumno.
+- Calendario de clases y asistencias.
+
+### 🧵 Atelier
+- Gestión de clientes, productos (prendas), citas y pagos.
+- Calendario de citas y vinculación con productos.
+- Control de estados de prendas y pagos parciales.
+- Fichas detalladas de clientes y productos.
+
+### 🎨 Colaboración con Diseñador (Llop)
+- Gestión de prendas confeccionadas para el diseñador externo.
+- Pedidos individuales por prenda, con fechas y estados.
+- Galería de imágenes técnicas y fichas técnicas editables.
+- Calendario de entregas y seguimiento de pedidos.
+
+### 🧑‍💼 Empleados y Usuarios
+- Control de acceso y roles (administrador/usuario estándar).
+- Gestión de empleados y permisos.
+
+### 📊 Panel de Inicio (Dashboard)
+- Estadísticas en tiempo real: alumnos activos, prendas entregadas, pagos, etc.
+- Gráficas interactivas para análisis de actividad y evolución.
+
+## 🔒 Seguridad
+- Autenticación obligatoria y control de sesiones.
+- Contraseñas cifradas y requisitos de seguridad.
+- Validación y saneamiento de datos en formularios.
+- Control de permisos según rol.
+- Copias de seguridad automáticas.
+- Cumplimiento de LOPD y RGPD.
+
+## 🚀 Despliegue
+La aplicación está desplegada y en uso real en: [https://treseleapp.es/](https://treseleapp.es/)
+
+## 🌱 Mejoras Futuras
+- Notificaciones automáticas por email/SMS
+- Generación de facturas y descargables
+- Exportación de informes a PDF/Excel
+- Login en dos pasos
+- Módulo de cursos y workshops
+- Gestión de ingresos y gastos
+- Inventario de compras
+- Aplicación móvil
+
+## 📄 Licencia
+Proyecto privado en uso real. Para más información o colaboración, contactar con el equipo de Tresele.
+
+---
+
 # revicion tresele
 
 ## Configuración
